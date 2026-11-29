@@ -1,0 +1,56 @@
+{
+  "updated_at": "2026-11-29",
+  "portal_url": "https://ai.wanhe.info/p/claude-pro-max/",
+  "network_url": "https://ai.wanhe.info/network-env/",
+  "api_url": "https://ai.wanhe.info/p/api-relay-credits/",
+  "plans": {
+    "claude_pro_account": {
+      "label": "Claude Pro 高存活独享成品号",
+      "price_cny": 399,
+      "warranty_days": 30
+    },
+    "claude_max_sub": {
+      "label": "Claude Max 高配算力订阅",
+      "price_cny": 1299,
+      "warranty_days": 30
+    },
+    "kyc_persona": {
+      "label": "Claude Persona 身份验证协助",
+      "price_cny": 189
+    },
+    "kyc_portal": {
+      "label": "Claude Portal 门户验证协助",
+      "price_cny": 259
+    },
+    "static_residential_ip": {
+      "label": "专享防封静态家宽",
+      "price_cny": 299
+    },
+    "api_relay_starter": {
+      "label": "多模型 API 中转 ($10 永不过期)",
+      "price_cny": 29
+    }
+  },
+  "high_risk_triggers": [
+    {
+      "code": "SHARED_DATACENTER_IP",
+      "weight": 40,
+      "desc": "千人共享机场/机房 IP 出口"
+    },
+    {
+      "code": "CROSS_COUNTRY_JUMP",
+      "weight": 30,
+      "desc": "一周内频繁跨美/日/新/欧多国切节点"
+    },
+    {
+      "code": "TIMEZONE_LOCALE_MISMATCH",
+      "weight": 15,
+      "desc": "UTC+8 时区与中文 Locale 直接挂美欧网页端"
+    },
+    {
+      "code": "LOW_COST_IOS_SELF_RECHARGE",
+      "weight": 35,
+      "desc": "低价无质保 iOS 自助充值触发二审 KYC"
+    }
+  ]
+}

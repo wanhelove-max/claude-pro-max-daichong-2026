@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-env-doctor"
+version = "1.0.0"
+description = "Claude Pro/Max/Claude Code local anti-ban & cost doctor"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]
